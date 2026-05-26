@@ -34,3 +34,8 @@ Example:
 
 http://localhost:8080/weather?city=Delhi
 
+## Important
+
+Add your own API key in `src/main/resources/application.properties` before running the application.
+
+You can get a free API key from :https://www.visualcrossing.com/
